@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #13131f;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.top-header {
+    background-color: #1c1c2e;
+    border-bottom: 3px solid #f5b800;
+    padding: 20px;
+    text-align: right;
+}
+
+.header-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.top-header h1 {
+    color: #f5b800;
+    font-size: 1.45rem;
+    margin-bottom: 4px;
+}
+
+.top-header p {
+    color: #a0a0b8;
+    font-size: 0.9rem;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+.todo-wrapper {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.title-section h2 {
+    color: #f5b800;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.title-section p {
+    color: #8f8fa8;
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    flex: 1;
+    background-color: #1c1c2e;
+    border: 1px solid #2e2e44;
+    border-radius: 10px;
+    padding: 14px 16px;
+    color: #ffffff;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #f5b800;
+}
+
+.input-group input::placeholder {
+    color: #6c6c85;
+}
+
+.btn-add {
+    background-color: #f5b800;
+    color: #13131f;
+    border: none;
+    border-radius: 10px;
+    padding: 0 26px;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: filter 0.15s;
+}
+
+.btn-add:hover {
+    filter: brightness(1.1);
+}
+
+.controls-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn {
+    background-color: #1c1c2e;
+    color: #a0a0b8;
+    border: 1px solid #2e2e44;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-btn.active {
+    background-color: #363022;
+    color: #f5b800;
+    border-color: #f5b800;
+    font-weight: 600;
+}
+
+.btn-clear-completed {
+    background-color: #361d24;
+    color: #ff5c6c;
+    border: 1px solid #5c2a33;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: filter 0.15s;
+}
+
+.btn-clear-completed:hover {
+    filter: brightness(1.15);
+}
+
+.task-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-item {
+    background-color: #1c1c2e;
+    border: 1px solid #2e2e44;
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: right;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    cursor: pointer;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    accent-color: #f5b800;
+    cursor: pointer;
+}
+
+.task-text {
+    font-size: 1rem;
+    color: #ffffff;
+    word-break: break-word;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #6c6c85;
+}
+
+.btn-delete-task {
+    background: transparent;
+    border: none;
+    color: #ff5c6c;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.btn-delete-task:hover {
+    background-color: rgba(255, 92, 108, 0.15);
+}
+
+.empty-state {
+    padding: 45px 15px;
+    color: #6c6c85;
+}
+
+.empty-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    opacity: 0.6;
+}
+
+.footer-counter {
+    color: #8f8fa8;
+    font-size: 0.95rem;
+    margin-top: 15px;
+}
+
+.footer-counter span {
+    color: #f5b800;
+    font-weight: 700;
+}
+
+.bottom-footer {
+    background-color: #181826;
+    border-top: 1px solid #2a2a3d;
+    color: #7a7a96;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.85rem;
+}
